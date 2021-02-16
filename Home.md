@@ -8,8 +8,10 @@ The back-end intermediate server that powers the GUI system can be found in this
 
 # 2. What this Wiki Covers 
 
-_Further into the future this Wiki page is designed to contain all information needed about the front-end GUI system._
-_As development on the project continues these pages are going to be populated with relevant topics regarding the understand and methodology behind the system's development. The main purpose of this wiki is to help current and future members of the GUI project get an understanding in the development of the project._
+**Note:**
+
+The current implementation of the back-end server returns the PDUs in JSON using an integer as the key for each of the fields. (Example: speed is returned with the key 12, RPM with the key 5 etc...). To make things easier a cheat-sheet is included in `parser.js` that lists the name of each field as explained in the backend server wiki with the corresponding integer that it's returned as. 
+
 
 # 3. Building & Running 
 
