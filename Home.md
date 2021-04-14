@@ -8,18 +8,7 @@ The back-end intermediate server that powers the GUI system can be found in this
 
 # 2. Building & Running 
 
-First make sure you have have `git` and `Node.js` installed on your machine. You can download `git` from [here](https://git-scm.com/downloads), and `Node.js` from [here](https://nodejs.org/en/). 
-
-To build and run the GUI application follow the steps outlined below: 
-1. Clone this repo using `https://github.com/sufst/wireless-telemetry-gui.git`
-2. Open the folder in a Terminal window. 
-3. Enter the `app` folder with `cd app`.
-4. Run `npm install` to install all needed dependencies 
-5. Run `npm run start`. 
-
-To connect to the back-end server follow the steps outlined in the corresponding repo [here](https://github.com/sufst/intermediate-server#3-building--running) and run `main.py`. At this point you should see logs being output in your terminal window. This indicates that the back-end server is working correctly. 
-
-_Note: If you run the backend server after you start the GUI app, you will need to restart the GUI for it to show up_
+_Instructions to build and run the latest version of the front-end telemetry GUI will be provided in due course_
 
 
 
